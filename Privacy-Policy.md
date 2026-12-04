@@ -17,7 +17,7 @@ Piano Transcriptionist doesn’t collect any personal data. Everything the app d
 
 ## Apple services the app uses
 
-- **Downloading resources:** the transcription models and the full-quality piano sound are downloaded from Apple’s servers through the App Store, without any information about you or your files.
+- **Downloading resources:** the transcription models are downloaded from Apple’s servers through the App Store, without any information about you or your files.
 - **Tips:** optional in-app tips are handled entirely by Apple. I see only anonymous sales totals, never who tipped.
 - **Ratings, crash reports, and usage statistics:** Apple may share anonymous crash reports and App Store statistics with developers, but only if you’ve chosen to share them in your device’s settings.
 
