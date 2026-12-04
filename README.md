@@ -1,6 +1,6 @@
 # Piano Transcriptionist
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/bce28928-14fa-4a0d-8193-884ba9541577" alt="Banner" width="200"/>
+  <img width="100" alt="Banner" src="https://github.com/user-attachments/assets/73b2e0cd-ed44-4f86-8e18-561e13c5a024"/>
 </p>
 
 Piano Transcriptionist turns existing piano recordings into editable MIDI and clean piano sheet music, directly on your device.
